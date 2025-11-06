@@ -92,5 +92,5 @@ def build_prompts(command:str):
 
 if __name__ == "__main__":
     print("hello world")
-    build_prompts("code a webapp")
+    build_prompts("create a")
 
