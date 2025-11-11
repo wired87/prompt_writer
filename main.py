@@ -95,12 +95,12 @@ if __name__ == "__main__":
     build_prompts("""
 
     PROMPT:
-    
+     
     
     
     
 
-    # extras:
+    # EXTRAS:
     - use clear oneliner comments before each fuction/method call and at the start of each method to intepret
     - use creative prints with emojicons
     - include th entire setup to init and run ray 
