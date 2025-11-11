@@ -92,5 +92,28 @@ def build_prompts(command:str):
 
 if __name__ == "__main__":
     print("hello world")
-    build_prompts("create a")
+    build_prompts("""
+
+    PROMPT:
+    
+    
+    
+    
+
+    # extras:
+    - use clear oneliner comments before each fuction/method call and at the start of each method to intepret
+    - use creative prints with emojicons
+    - include th entire setup to init and run ray 
+    - include a r.txt (requiremens)
+    - proviede working ready2use code
+    - define the entire codebase inside a single file
+    - each worker must be deployed from 
+    - define a clear step by step workflow hat executes each possibel cli action wrapped isnide a testing def and if name amin call
+    - include funcitnoality to load picked datatypes(fucntions & classes) for all defined workflows inisde a ray.remote
+    - use pyvis for rendering the generated graph file -> save the generated html file in content root
+    - define each defined workflow inside a ray.remote
+    - anaylze all included files for the exact code schema -> adapt your code 
+
+
+    """)
 
